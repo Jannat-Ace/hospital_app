@@ -17,7 +17,6 @@ $result = $conn->query($sql);
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
     <style>
         .table-responsive { margin-top: 20px; }
-        /* Make the table scroll horizontally on small screens */
     </style>
 </head>
 <body>
